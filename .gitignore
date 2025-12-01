@@ -1,0 +1,27 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Dossiers de dépendances
+node_modules/
+
+# Fichiers d'environnement
+.env
+.env.local
+
+# Fichiers de build
+dist/
+build/
+
+# Fichiers d'éditeur
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Fichiers de logs
+*.log
+npm-debug.log*
+
+# Fichiers système Windows
+desktop.ini
