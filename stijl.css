@@ -1,0 +1,190 @@
+/* drie basisstijlregels om je te helpen */
+:root {font-size: 100%;  /* zet je dit op 62.5%, dan is elke rem 10px waard, anders 16px */ }
+html {box-sizing: border-box;}
+*, *:before, *:after {box-sizing: inherit;}
+
+/* hier komt jouw css*/
+
+body{
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #eef5ff 0%, #f7fbff 30%, #e9f0ff 100%);
+    color:#333333;
+    text-align: center;
+    margin: 20px;
+    min-height: 100vh;
+    padding: 20px;
+}
+form{
+    margin-bottom: 20px;
+}
+h1{
+    font-weight:700;
+    margin: 24px auto 24px;
+    letter-spacing: 0.2px;
+}
+input{
+    margin-bottom:10px;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+button{
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #add8e6;
+    color:black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #87ceeb;
+}
+
+/* Variables et thème */
+:root{
+    --color-text: #2e2f33;
+    --color-bg: #ffffff;
+    --color-border: #d6eaf8;
+    --color-primary: #3b82f6; /* primaire */
+    --color-primary-light: #60a5fa;
+    --color-primary-hover: #2563eb;
+    --radius: 10px;
+    --shadow: 0 8px 20px rgba(0,0,0,0.06);
+    --gap: 1rem;
+    --bg-gradient: linear-gradient(135deg, #eef5ff 0%, #f7fbff 30%, #e9f0ff 100%);
+    --glass-bg: rgba(255,255,255,0.6);
+    --glass-border: rgba(255,255,255,0.35);
+}
+
+body{
+    background: var(--bg-gradient);
+    color: var(--color-text);
+    position: relative;
+}
+
+/* Carte conteneur */
+.card{
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 28px;
+    text-align: left;
+    border: 1px solid var(--glass-border);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(59,130,246,0.12), var(--shadow);
+    background-color: var(--glass-bg);
+    backdrop-filter: blur(10px);
+}
+
+/* Formulaire */
+form#converter-form{
+    display: grid;
+    gap: var(--gap);
+}
+
+label{
+    font-weight: 600;
+}
+
+input[type="number"]{
+    width: 100%;
+    border: 1px solid #d8e2ee;
+    border-radius: 12px;
+    outline: none;
+    transition: box-shadow .2s ease, border-color .2s ease;
+}
+
+input[type="number"]:focus-visible,
+button:focus-visible{
+    outline: 3px solid var(--color-primary-light);
+    outline-offset: 2px;
+}
+
+button#convert-btn{
+    width: 100%;
+    background-image: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(37,99,235,0.25);
+    transition: transform .08s ease, box-shadow .2s ease, filter .2s ease;
+}
+
+button#convert-btn:hover{
+    filter: brightness(1.02);
+    box-shadow: 0 10px 18px rgba(37,99,235,0.3);
+}
+
+button#convert-btn:active{
+    transform: translateY(1px);
+}
+
+#direction{
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #d8e2ee;
+    border-radius: 12px;
+    background-color: #fff;
+    transition: box-shadow .2s ease, border-color .2s ease;
+}
+
+#direction:hover,
+input[type="number"]:hover{
+    border-color: #c2d4e8;
+}
+
+#rate-note{
+    margin-top: 8px;
+    color: #566573;
+}
+
+#result{
+    margin-top: 12px;
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+@media (max-width: 520px){
+    body{ margin: 12px; padding: 12px; }
+    .card{ padding: 16px; }
+}
+
+/* Sous-titre */
+.subtitle{
+    color: #5b6470;
+    margin: 4px auto 18px;
+}
+
+/* Décor de fond premium */
+.bg-decor{
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+}
+.bg-decor::before,
+.bg-decor::after{
+    content: "";
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: .55;
+}
+.bg-decor::before{
+    top: -60px; left: -60px;
+    background: radial-gradient(closest-side, #a5b4fc, transparent 70%);
+}
+.bg-decor::after{
+    right: -80px; bottom: -40px;
+    background: radial-gradient(closest-side, #93c5fd, transparent 70%);
+}
+
+/* Footer */
+.site-footer{
+    margin-top: 20px;
+    color: #6b7280;
+    font-size: .9rem;
+}

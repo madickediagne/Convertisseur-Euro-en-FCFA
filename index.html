@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Convertisseur de devises: Euro (€) vers Franc CFA (XOF) avec calcul instantané et formatage français.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="reset.css">
+	<link rel="stylesheet" href="stijl.css">
+	<title>Convertisseur Euro en FCFA</title>
+</head>
+<body>
+	<h1>Convertisseur Euro en FCFA</h1>
+	<p class="subtitle">Un convertisseur simple, rapide et élégant pour vos montants EUR ↔ XOF</p>
+
+	<div class="bg-decor" aria-hidden="true"></div>
+
+	<div class="card" role="region" aria-label="Convertisseur Euro / Franc CFA">
+		<form id="converter-form" novalidate>
+			<label for="direction">Conversion</label>
+			<select id="direction" name="direction">
+				<option value="eur-xof">Euro (€) → Franc CFA (XOF)</option>
+				<option value="xof-eur">Franc CFA (XOF) → Euro (€)</option>
+			</select>
+
+			<label for="amount" id="amount-label">Montant en Euro (€)</label>
+			<input type="number" id="amount" name="amount" placeholder="Entrez un montant" inputmode="decimal" step="0.01" min="0" required>
+			<button type="submit" id="convert-btn">Convertir</button>
+		</form>
+
+		<p id="rate-note">Taux utilisé: 1 € = 655,957 XOF</p>
+		<p id="result" aria-live="polite"></p>
+	</div>
+
+	<script src="script.js" defer></script>
+
+	<footer class="site-footer" role="contentinfo">
+		<p>Conçu avec ❤ pour une expérience fluide et professionnelle.</p>
+	</footer>
+</body>
+</html>
